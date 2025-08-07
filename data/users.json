@@ -1,0 +1,29 @@
+[
+    {
+        "username": "john_doe",
+        "email": "john@example.com",
+        "password": "hashed_password_123",
+        "address": "123 Main St, Pune"
+    },
+    {
+        "username": "alice_smith",
+        "email": "alice@example.com",
+        "password": "hashed_password_456",
+        "address": "456 Hilltop Ave, Mumbai"
+    },
+    {
+        "username": "yash",
+        "email": "yash@123",
+        "password": "$2b$12$59iufbjgBEdqgsekBhrGquAor6MnqFDnPoK8pfBS2tVEfj9n5QfNu",
+        "is_admin": false,
+        "address": "pune",
+        "cart": [],
+        "orders": []
+    },
+    {
+        "username": "yash2",
+        "email": "yash@1234",
+        "password": "$2b$12$QVImALgCVkuAz2PSnXsTMubZ5OwEeSBmtUPeiAxqfsuFrT/q6leIS",
+        "is_admin": true
+    }
+]
